@@ -1,0 +1,31 @@
+{
+  "name": "repcoach",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "vision": "node scripts/copy-vision.mjs",
+    "dev": "npm run vision && next dev",
+    "build": "npm run vision && next build",
+    "start": "next start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/saira": "^5.3.1",
+    "@fontsource/saira-condensed": "^5.3.1",
+    "@mediapipe/tasks-vision": "^1.5.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
