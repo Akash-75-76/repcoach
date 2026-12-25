@@ -1,5 +1,7 @@
 # RepCoach
 
+**Live:** https://repcoach-rho.vercel.app
+
 A workout coach that runs in the browser. It watches you through the camera, counts your reps and tells you,
 out loud, what to fix. The video never leaves your device.
 
