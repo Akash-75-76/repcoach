@@ -45,7 +45,7 @@ export class RepCounter {
     if (body && this.started === null) this.side = sideFor(ex, body);
     if (!body || !visibleEnough(ex, body, this.side)) {
       if (now - this.lastSeen > LOST_MS) this.reset();
-      return { inView: now - this.lastSeen < LOST_MS && this.lastSeen > 0, depth: this.depth(), angle: this.smooth ?? ex.rest, fault: null, rep: null };
+      return { inView: now - this.lastSeen < LOST_MS && this.lastSeen > 0, depth: this.depth(), angle: Math.round(this.smooth ?? ex.rest), fault: null, rep: null };
     }
     this.lastSeen = now;
     const raw = ex.measure(body, this.side);
